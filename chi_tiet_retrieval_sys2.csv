@@ -1,0 +1,60 @@
+﻿STT,Câu hỏi,Trạng thái,ID Mong đợi (Excel),ID Tìm thấy (FAISS),ID Khớp
+1,Nhãn hiệu được bảo hộ khi nào?,✅ TRÚNG,"article_564, clause_566, clause_567","point_735, article_564, point_734, point_1029, clause_760",article_564
+2,"Theo Luật Sở hữu trí tuệ (sửa đổi), Nhà nước có chính sách nào để khuyến khích, thúc đẩy hoạt động đổi mới sáng tạo, khai thác tài sản trí tuệ?",✅ TRÚNG,"article_76, clause_78","clause_79, clause_78, clause_10, article_76, clause_8","article_76, clause_78"
+3,"Dự kiến được thế chấp quyền tác giả, quyền sở hữu công nghiệp để vay vốn đúng không?",❌ TRƯỢT,"article_388, clause_389","clause_184, article_339, clause_968, clause_1039, article_1614",
+4,Quyền tài sản đối với tác phẩm có những gì?,❌ TRƯỢT,"article_174, ","clause_175, clause_1003, clause_1005, clause_271, clause_113",
+5,Tác phẩm mỹ thuật ứng dụng có được bảo hộ quyền tác giả không?,✅ TRÚNG,"article_117, clause_118, point_125","article_212, article_114, article_117, clause_115, article_134",article_117
+6,Xâm phạm quyền nhân thân có phải là hành vi xâm phạm quyền tác giả không?,✅ TRÚNG,"article_253, clause_254","clause_254, point_1725, article_253, article_165, article_1614","article_253, clause_254"
+7,Quyền tài sản đối với tác phẩm bao gồm những gì?,✅ TRÚNG,"article_174, clause_175","clause_175, clause_271, clause_1005, clause_113, clause_1003",clause_175
+8,Quyền sở hữu công nghiệp đối với sáng chế được xác lập trên cơ sở nào?,✅ TRÚNG,"article_61, clause_64, point_65","clause_64, point_69, point_65, point_68, clause_28","clause_64, point_65"
+9,Xâm phạm quyền tài sản có phải là hành vi xâm phạm quyền tác giả không?,✅ TRÚNG,"article_253, clause_255","clause_255, clause_325, clause_1003, article_253, clause_113","article_253, clause_255"
+10,"Tự sao chép một bản để nghiên cứu khoa học, học tập của cá nhân có được xem là xâm phạm quyền tác giả không?",✅ TRÚNG,"article_214, clause_215, point_216","point_216, point_185, article_253, clause_1573, clause_260",point_216
+11,Để đánh giá là nhãn hiệu nổi tiếng phải đáp ứng các tiêu chí nào?,✅ TRÚNG,article_595,"article_595, point_678, point_836, clause_832, clause_676",article_595
+12,Nhãn hiệu không được bảo hộ với danh nghĩa nhãn hiệu có những dấu hiệu nào?,✅ TRÚNG,article_568,"article_568, point_734, article_498, article_549, article_564",article_568
+13,Quyền tác giả đối với tác phẩm âm nhạc sáng tác như thế nào?,✅ TRÚNG,"article_117, article_165, article_167, article_174, clause_118","clause_194, clause_188, clause_26, article_165, point_196",article_165
+14,Dịch vụ đại diện sở hữu công nghiệp bao gồm những gì?,✅ TRÚNG,"article_1256, clause_1257","clause_1257, article_1256, article_1280, point_1283, clause_1261","article_1256, clause_1257"
+15,Việc ghi nhận tổ chức đủ điều kiện kinh doanh dịch vụ đại diện sở hữu công nghiệp được thực hiện thế nào và điều kiện kinh doanh là gì?,❌ TRƯỢT,"article_531, clause_532","clause_1294, clause_1278, clause_1295, article_1277, article_1293",
+16,Loại hình tác phẩm nào được bảo hộ quyền tác giả?,✅ TRÚNG,"article_117, clause_118, clause_131","article_117, clause_115, article_114, article_247, article_212",article_117
+17,Thời hạn bảo hộ bằng độc quyền kiểu dáng công nghiệp là bao lâu?,✅ TRÚNG,"article_708, clause_712","clause_712, clause_1129, clause_723, clause_760, clause_711",clause_712
+18,Khi nào kiểu dáng công nghiệp được coi là có tính mới?,✅ TRÚNG,article_531,"article_531, clause_532, clause_535, article_539, clause_1017",article_531
+19,Đối tượng nào không được bảo hộ với danh nghĩa kiểu dáng công nghiệp?,✅ TRÚNG,article_526,"article_526, article_549, clause_1056, point_65, point_538",article_526
+20,Quyền tác giả được bảo hộ bao lâu kể từ thời điểm tác giả qua đời?,✅ TRÚNG,article_247,"clause_1778, clause_115, article_114, point_251, article_247",article_247
+21,Tên của giống cây trồng đăng ký bảo hộ quyền sở hữu trí tuệ không được coi là phù hợp khi nào?,❌ TRƯỢT,"article_1319, clause_1322","clause_1425, clause_1320, point_1385, clause_1514, clause_1519",
+22,Bằng bảo hộ giống cây trồng có thể bị đình chỉ hiệu lực trong trường hợp nào?,✅ TRÚNG,"article_1383, clause_1384","clause_1384, clause_1397, clause_1382, clause_1401, article_1379",clause_1384
+23,Người biểu diễn nào chỉ được hưởng quyền nhân thân khi được bảo hộ quyền liên quan? Quyền nhân thân của người biểu diễn gồm những gì?,✅ TRÚNG,"article_265, clause_266, clause_268","clause_63, clause_448, clause_266, clause_331, clause_622",clause_266
+24,Cá nhân đáp ứng các điều kiện gì thì được cấp chứng chỉ hành nghề dịch vụ đại diện sở hữu công nghiệp?,✅ TRÚNG,"article_1280, clause_1284","clause_1284, point_1282, clause_1281, clause_1360, article_1280","article_1280, clause_1284"
+25,"Chủ sở hữu quyền tác giả không có quyền ngăn cấm tổ chức, cá nhân khác thực hiện các hành vi sao chép bài viết khi nào?",✅ TRÚNG,"article_174, clause_184","clause_184, clause_289, clause_279, clause_260, clause_299",clause_184
+26,"Sử dụng bài viết đã công bố không phải xin phép, không phải trả tiền bản quyền tác giả khi nào?",❌ TRƯỢT,article_214,"clause_215, clause_239, clause_312, point_240, clause_303",
+27,Đơn đăng ký sở hữu công nghiệp bị coi là không hợp lệ trong trường hợp nào?,✅ TRÚNG,"article_872, clause_874","clause_874, clause_873, clause_1434, clause_890, point_915",clause_874
+28,Rút đơn đăng ký sở hữu công nghiệp có được hoàn trả lệ phí không?,✅ TRÚNG,"article_930, clause_932","article_930, point_1271, clause_968, clause_890, clause_1295",article_930
+29,Các hành vi sử dụng nhãn hiệu nổi tiếng gồm các hành nào?,❌ TRƯỢT,"article_1010, clause_1015","clause_1028, point_678, point_830, point_734, point_836",
+30,Các dấu hiệu nào không được bảo hộ dưới danh nghĩa nhãn hiệu nổi tiếng?,✅ TRÚNG,article_568,"article_568, article_498, article_549, article_526, point_734",article_568
+31,Nhãn hiệu nổi tiếng là gì?,✅ TRÚNG,"article_23, clause_50","clause_50, clause_601, clause_603, clause_46, point_734",clause_50
+32,Nhãn hiệu nổi tiếng không đăng ký có được bảo hộ không?,❌ TRƯỢT,"article_507, ","article_568, point_734, point_735, article_564, clause_1734",
+33,Đánh giá một nhãn hiệu là nổi tiếng dựa trên các tiêu chí nào?,✅ TRÚNG,article_595,"article_595, point_836, clause_676, clause_50, point_679",article_595
+34,Trường hợp nào thì đơn đăng ký nhãn hiệu bị coi là không hợp lệ?,✅ TRÚNG,"article_872, clause_874","clause_1434, clause_889, point_585, clause_874, clause_825",clause_874
+35,Đơn đăng ký nhãn hiệu không hợp lệ về hình thức sẽ được xử lý như thế nào và đơn có được công khai trước khi thẩm định không?,✅ TRÚNG,"article_872, clause_881, clause_886, clause_887, article_888, clause_889","clause_889, point_915, point_732, clause_1779, clause_874",clause_889
+36,Quyền tài sản trong sở hữu trí tuệ bao gồm những quyền nào?,✅ TRÚNG,"article_174, clause_175","clause_1005, clause_25, clause_271, clause_1003, clause_175",clause_175
+37,Việc đánh giá nhãn hiệu nổi tiếng được dựa trên các tiêu chí nào?,✅ TRÚNG,article_595,"article_595, point_836, clause_676, clause_603, point_678",article_595
+38,Game có phải là tác phẩm được bảo hộ bản quyền không?,✅ TRÚNG,"article_117, clause_118, point_130","article_117, clause_132, article_114, clause_115, point_1353",article_117
+39,Người thiết kế game có quyền gì đối với sản phẩm?,❌ TRƯỢT,article_200,"clause_1000, clause_1121, clause_667, clause_1003, clause_1124",
+40,Logo thương hiệu có thuộc đối tượng quyền sở hữu trí tuệ?,❌ TRƯỢT,"article_23, clause_27, clause_46","article_19, clause_73, point_1696, article_72, clause_25",
+41,Hồ sơ đăng ký bản quyền chương trình truyền hình thực tế bao gồm những gì?,✅ TRÚNG,"article_420, clause_422","clause_422, point_464, clause_474, point_300, article_420","article_420, clause_422"
+42,Bằng độc quyền giải pháp hữu ích hết hiệu lực có được cấp lại không?,✅ TRÚNG,"article_708, article_721, clause_711, clause_722","clause_495, clause_737, clause_1097, clause_1095, clause_711",clause_711
+43,Các trường hợp nào chủ sở hữu đối tượng sở hữu công nghiệp không có quyền ngăn cấm người khác sử dụng đối tượng sở hữu công nghiệp?,✅ TRÚNG,article_1037,"article_1037, clause_1039, clause_184, point_1007, clause_1038",article_1037
+44,Quyền sở hữu công nghiệp có thể bị hạn chế bởi các yếu tố nào?,✅ TRÚNG,article_1105,"article_1105, clause_1203, point_69, clause_64, clause_1195",article_1105
+45,Văn bằng bảo hộ bị hủy bỏ trong trường hợp nào?,❌ TRƯỢT,article_747,"clause_748, clause_759, clause_726, clause_752, clause_705",
+46,Văn bằng bảo hộ có hiệu lực bao lâu?,✅ TRÚNG,article_708,"article_708, clause_748, clause_760, article_704, clause_759",article_708
+47,Tác phẩm văn học nghệ thuật dân gian có được bảo hộ quyền tác giả hay không?,✅ TRÚNG,"article_117, clause_118, point_129","article_205, article_212, clause_118, clause_116, article_114",clause_118
+48,Có được ủy quyền cho cá nhân khác nộp hồ sơ đăng ký quyền tác giả không?,✅ TRÚNG,"article_420, clause_421","clause_421, point_427, clause_449, clause_416, clause_417",clause_421
+49,Thời gian cấp đổi Giấy chứng nhận đăng ký quyền tác giả trong trường hợp thay đổi chủ sở hữu là bao lâu?,✅ TRÚNG,"article_445, clause_446","clause_446, article_437, clause_434, clause_449, clause_88",clause_446
+50,Quy chế sử dụng nhãn hiệu chứng nhận phải đảm bảo gì về nội dung?,✅ TRÚNG,"article_820, clause_832","clause_832, point_823, point_732, clause_1142, clause_826",clause_832
+51,Giấy chứng nhận đăng ký nhãn hiệu có thể được gia hạn nhiều lần liên tiếp không?,✅ TRÚNG,"article_708, clause_717","clause_717, clause_1142, clause_965, clause_802, point_730",clause_717
+52,Điều kiện để gia hạn liên tục Giấy chứng nhận đăng ký nhãn hiệu là gì?,✅ TRÚNG,"article_721, clause_723","clause_717, clause_1142, clause_802, clause_760, clause_723",clause_723
+53,Đối tượng nào có quyền đăng ký kiểu dáng công nghiệp?,✅ TRÚNG,article_658,"clause_659, clause_1107, clause_667, clause_1000, article_658",article_658
+54,Mức thù lao cho tác giả kiểu dáng công nghiệp được quy định như thế nào?,❌ TRƯỢT,article_1131,"clause_1146, clause_1138, clause_1132, point_1109, clause_720",
+55,Các dấu hiệu nào không được bảo hộ với danh nghĩa thương hiệu?,✅ TRÚNG,article_568,"article_568, article_609, article_498, point_1075, point_1076",article_568
+56,Sao chép tác phẩm rồi biến tấu lại có được xem là xâm phạm quyền tác giả không?,✅ TRÚNG,"article_253, article_174, clause_182","point_185, clause_260, article_1614, clause_132, article_253",article_253
+57,"Hết thời hạn bảo hộ quyền tác giả, các tác phẩm điện ảnh sẽ thuộc về ai?",❌ TRƯỢT,article_363,"clause_188, point_250, article_247, point_191, article_187",
+58,Những người nào có quyền đứng tên tác phẩm điện ảnh?,✅ TRÚNG,"article_187, clause_188","point_192, clause_188, article_187, clause_1616, clause_365","article_187, clause_188"
+59,Hồ sơ đăng ký nhãn hiệu nước ép trái cây phải có những tài liệu nào?,❌ TRƯỢT,"article_779, clause_780","article_820, clause_1779, clause_676, clause_1242, clause_1420",
