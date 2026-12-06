@@ -1,0 +1,29 @@
+# --- Hệ thống A: RAG với FAISS + Gemini (base.ipynb) ---
+pymupdf
+sentence-transformers
+faiss-cpu
+torch
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-google-genai
+
+# --- Hệ thống B: Knowledge Graph với Neo4j (data.ipynb, data_fix.ipynb) ---
+neo4j
+python-docx
+pypdf
+pytesseract
+pdf2image
+
+# --- Crawl dữ liệu (crawlipo.ipynb) ---
+requests
+beautifulsoup4
+
+# --- Đánh giá ---
+pandas
+
+# --- Môi trường ---
+python-dotenv
+jupyter

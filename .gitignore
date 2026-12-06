@@ -1,0 +1,28 @@
+# Bí mật
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sản phẩm sinh ra khi chạy notebook
+faiss_baseline/
+*.faiss
+*.pkl
+*.log
+my_extracted_text/
+
+# Hệ điều hành / IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
